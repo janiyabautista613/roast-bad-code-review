@@ -1,0 +1,1 @@
+You caught the missing comma, missed the SQL injection, and still stamped LGTM — you didn't review the code, you proofread the crime scene.
